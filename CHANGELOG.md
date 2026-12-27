@@ -1,5 +1,13 @@
 # Historique des versions
 
+## [0.3.2] - 2026-12-27
+
+- Le direct reprend tout seul, au moment présent, quand on revient sur Pantoufle
+- Réglages : la qualité vidéo se choisit une fois pour toutes
+- Enregistrer un programme se fait entièrement à la croix, heure de fin comprise
+- Les menus du lecteur (qualité, langues) suivent aussi la croix
+- Boutons « Oui » et « Non » alignés et centrés
+
 ## [0.3.1] - 2026-12-27
 
 - En direct, Bas affiche les commandes de la vidéo ; Haut ouvre toujours la liste des chaînes
