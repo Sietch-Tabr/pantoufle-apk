@@ -1,5 +1,13 @@
 # Historique des versions
 
+## [0.3.1] - 2026-12-27
+
+- En direct, Bas affiche les commandes de la vidéo ; Haut ouvre toujours la liste des chaînes
+- Après la connexion, Pantoufle revient à la TV en direct au lieu de l'espace client d'Orange
+- Gauche et Droite font défiler toutes les rangées de programmes, au-delà de l'écran
+- L'icône remplit toute sa case sur l'accueil de la TV
+- Le journal ne retient plus aucune touche utilisée pour écrire
+
 ## [0.3.0] - 2026-12-27
 
 - Nouvel accueil, avec des icônes, l'affiche des programmes et le logo des chaînes
