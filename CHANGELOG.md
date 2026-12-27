@@ -1,5 +1,10 @@
 # Historique des versions
 
+## [0.3.3] - 2026-12-27
+
+- Une mise à jour prête est proposée sur l'accueil : « Installer » ou « Plus tard »
+- Elle peut être reportée trois fois, de 24 heures à chaque fois
+
 ## [0.3.2] - 2026-12-27
 
 - Le direct reprend tout seul, au moment présent, quand on revient sur Pantoufle
