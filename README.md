@@ -1,6 +1,6 @@
 # Pantoufle
 
-Fichiers d'installation d'une petite application de télévision, faite pour un usage familial.
+Fichiers d'installation d'une application de télévision à usage privé.
 
 - Ce dépôt ne contient que les versions publiées, dans [Releases](../../releases), et leur [historique](CHANGELOG.md).
 - L'application installée se met à jour toute seule. Elle n'accepte que les versions signées par son auteur.
