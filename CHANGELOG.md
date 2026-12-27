@@ -1,5 +1,14 @@
 # Historique des versions
 
+## [0.4.0] - 2026-12-27
+
+- Un menu en haut de l'écran : Haut pour y monter, Bas pour en redescendre
+- Nouvel accueil : vos chaînes, vos replays, et ce qui passe en ce moment
+- TV en direct, Replay et Programme TV : plus rapides, et faits pour la télécommande
+- Maintenir OK sur une chaîne ou un replay le garde sur l'accueil
+- Un cadenas marque les chaînes que l'abonnement ne comprend pas
+- La liste des chaînes pendant le direct s'affiche aussitôt
+
 ## [0.3.3] - 2026-12-27
 
 - Une mise à jour prête est proposée sur l'accueil : « Installer » ou « Plus tard »
